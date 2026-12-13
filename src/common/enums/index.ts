@@ -1,0 +1,138 @@
+export enum RoleCode {
+  SUPER_ADMIN = 'SUPER_ADMIN',
+  ADMIN = 'ADMIN',
+  USER = 'USER',
+  TENANT_ADMIN = 'TENANT_ADMIN',
+  TENANT_MEMBER = 'TENANT_MEMBER',
+}
+
+export enum TenantStatus {
+  ACTIVE = 'ACTIVE',
+  INACTIVE = 'INACTIVE',
+  PENDING_SETUP = 'PENDING_SETUP',
+}
+
+export enum LeadStatus {
+  NEW = 'NEW',
+  INTERESTED = 'INTERESTED',
+  NOT_INTERESTED = 'NOT_INTERESTED',
+  BUSY = 'BUSY',
+  NOT_ATTEND = 'NOT_ATTEND',
+}
+
+export enum LeadPriority {
+  LOW = 'LOW',
+  MEDIUM = 'MEDIUM',
+  HIGH = 'HIGH',
+}
+
+export enum LeadSource {
+  MANUAL = 'MANUAL',
+  LEAD_FINDER = 'LEAD_FINDER',
+  AI_DISCOVERY = 'AI_DISCOVERY',
+}
+
+export enum LeadCallOutcome {
+  INTERESTED = 'INTERESTED',
+  NOT_INTERESTED = 'NOT_INTERESTED',
+  BUSY = 'BUSY',
+  NOT_ATTEND = 'NOT_ATTEND',
+}
+
+export enum FollowupStatus {
+  PENDING = 'PENDING',
+  COMPLETED = 'COMPLETED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum ClientStatus {
+  OPEN = 'OPEN',
+  COMPLETED = 'COMPLETED',
+  CANCELLED_BY_CLIENT = 'CANCELLED_BY_CLIENT',
+  CANCELLED_BY_BTS = 'CANCELLED_BY_BTS',
+}
+
+export enum ActivityType {
+  CALL = 'CALL',
+  FOLLOW_UP = 'FOLLOW_UP',
+  MEETING = 'MEETING',
+  TASK = 'TASK',
+}
+
+export enum ActivityStatus {
+  SCHEDULED = 'SCHEDULED',
+  COMPLETED = 'COMPLETED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum SearchStatus {
+  PENDING = 'PENDING',
+  IN_PROGRESS = 'IN_PROGRESS',
+  COMPLETED = 'COMPLETED',
+  FAILED = 'FAILED',
+}
+
+export enum ApiProvider {
+  GOOGLE_PLACES = 'GOOGLE_PLACES',
+}
+
+export enum AccountManagerStatus {
+  ACTIVE = 'ACTIVE',
+  INACTIVE = 'INACTIVE',
+}
+
+export enum CommercialMasterStatus {
+  ACTIVE = 'ACTIVE',
+  INACTIVE = 'INACTIVE',
+}
+
+export enum SubscriptionStatus {
+  TRIALING = 'TRIALING',
+  ACTIVE = 'ACTIVE',
+  OVERDUE = 'OVERDUE',
+  GRACE_PERIOD = 'GRACE_PERIOD',
+  EXPIRED = 'EXPIRED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum InvoiceStatus {
+  DRAFT = 'DRAFT',
+  ISSUED = 'ISSUED',
+  PAID = 'PAID',
+  PARTIALLY_PAID = 'PARTIALLY_PAID',
+  OVERDUE = 'OVERDUE',
+  VOID = 'VOID',
+}
+
+export enum PaymentMethod {
+  MANUAL_UPI = 'MANUAL_UPI',
+  BANK_TRANSFER = 'BANK_TRANSFER',
+  YOUPI_UPI = 'YOUPI_UPI',
+}
+
+export enum PaymentStatus {
+  PENDING_RECONCILIATION = 'PENDING_RECONCILIATION',
+  VERIFIED = 'VERIFIED',
+  REJECTED = 'REJECTED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum PaymentAttemptStatus {
+  CREATED = 'CREATED',
+  CHECKOUT_OPEN = 'CHECKOUT_OPEN',
+  PROVIDER_REPORTED_SUCCESS = 'PROVIDER_REPORTED_SUCCESS',
+  AWAITING_RECONCILIATION = 'AWAITING_RECONCILIATION',
+  VERIFIED = 'VERIFIED',
+  FAILED = 'FAILED',
+  EXPIRED = 'EXPIRED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum ProviderEventStatus {
+  RECEIVED = 'RECEIVED',
+  PROCESSED = 'PROCESSED',
+  DUPLICATE = 'DUPLICATE',
+  FAILED = 'FAILED',
+  IGNORED = 'IGNORED',
+}
+

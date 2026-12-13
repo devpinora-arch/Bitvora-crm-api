@@ -1,0 +1,22 @@
+{
+  "google": {
+    "enabled": false,
+    "places": {
+      "apiKey": "",
+      "apiVersion": "new",
+      "textSearchEndpoint": "https://places.googleapis.com/v1/places:searchText",
+      "pageSize": 20,
+      "maxPagesPerSearch": 1,
+      "maxRequestsPerMinute": 10,
+      "searchTimeoutMs": 15000
+    }
+  },
+  "payment": {
+    "provider": "youpi-pg",
+    "upi": {
+      "id": "",
+      "payeeName": "Bithaven Technology Solutions",
+      "currency": "INR"
+    }
+  }
+}

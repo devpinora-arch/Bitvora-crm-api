@@ -1,0 +1,82 @@
+{
+  "exportedAt": "2026-10-26T08:26:18.867Z",
+  "user": {
+    "id": "27173091-2011-45ce-954e-953e244d51af",
+    "email": "textile@gmail.com",
+    "tenant_id": "7005330d-26da-452a-b8d4-319c70d08715"
+  },
+  "tenant": {
+    "id": "7005330d-26da-452a-b8d4-319c70d08715",
+    "vendor_code": "VND-0005",
+    "business_name": "Textile",
+    "business_email": "textile@gmail.com",
+    "business_phone": "9876543210",
+    "address": null,
+    "city": null,
+    "state": null,
+    "pincode": null,
+    "status": "ACTIVE",
+    "deactivation_reason": null,
+    "deactivated_at": null,
+    "deactivated_by": null,
+    "activated_at": null,
+    "created_by": "f5f6f345-df73-4eff-a78b-fbdf0c2dd1af",
+    "created_at": "2026-10-22T10:27:20.466Z",
+    "updated_at": "2026-10-22T10:27:20.466Z"
+  },
+  "subscription": {
+    "id": "a8bdcfa9-2a09-4a22-a95c-7846c6eba01e",
+    "tenant_id": "7005330d-26da-452a-b8d4-319c70d08715",
+    "plan_code": "PRO_MONTHLY",
+    "base_amount": "660.00",
+    "tax_percentage": "18.00",
+    "status": "OVERDUE",
+    "trial_starts_at": null,
+    "trial_ends_at": null,
+    "current_period_start": "2026-10-01T00:00:00.000Z",
+    "current_period_end": "2026-10-31T23:59:59.999Z",
+    "billing_start_date": null,
+    "is_grandfathered": false,
+    "created_at": "2026-10-26T08:22:30.189Z",
+    "updated_at": "2026-10-26T08:22:30.189Z"
+  },
+  "invoices": [
+    {
+      "id": "36533078-87ae-48d0-b031-3d183a972000",
+      "invoice_number": "PIN-202610-0030",
+      "tenant_id": "7005330d-26da-452a-b8d4-319c70d08715",
+      "subscription_id": null,
+      "billing_period_start": "2026-10-01T00:00:00.000Z",
+      "billing_period_end": "2026-10-31T23:59:59.999Z",
+      "subtotal": "660.00",
+      "tax_amount": "118.80",
+      "late_penalty": "0.00",
+      "total_amount": "778.80",
+      "paid_amount": "0.00",
+      "balance_due": "778.80",
+      "due_date": "2026-10-05T23:59:59.999Z",
+      "status": "ISSUED",
+      "is_overdue": true,
+      "penalty_applied": false,
+      "is_test": false,
+      "environment": "PRODUCTION",
+      "items": [
+        {
+          "id": "9813eafb-639e-4ef2-9769-629a78766856",
+          "invoice_id": "36533078-87ae-48d0-b031-3d183a972000",
+          "description": "Bitvora Pro Monthly Subscription (2026-10)",
+          "quantity": 1,
+          "unit_price": "660.00",
+          "amount": "660.00",
+          "is_prorated": false,
+          "created_at": "2026-10-26T08:22:30.189Z"
+        }
+      ],
+      "created_at": "2026-10-26T08:22:30.189Z",
+      "updated_at": "2026-10-26T08:22:30.189Z"
+    }
+  ],
+  "payments": [],
+  "attempts": [],
+  "receipts": []
+}
